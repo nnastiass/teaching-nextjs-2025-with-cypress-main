@@ -57,8 +57,11 @@ describe('Album Catalog - Interactions', () => {
         cy.get('[data-cy="search-input"]').should('have.value', searchTerm);
     });
 
+
     it('navigate to non existent album', () => {
         cy.visit('/album/666')
         cy.get('[data-cy="album-not-found"]').should('be.visible');
     });
+
+    
 });
